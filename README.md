@@ -1,6 +1,6 @@
 # demoblaze.com – Laptop Purchase E2E Suite
 
-Cypress + TypeScript tests for the "buy a laptop" flow on https://www.demoblaze.com.
+Cypress + TypeScript tests for the "buy a laptop" and login flows on https://www.demoblaze.com.
 
 ## Setup
 
