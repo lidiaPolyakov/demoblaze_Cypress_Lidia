@@ -9,6 +9,7 @@ Install Node.js (latest version), then install dependencies:
 ```
 npm install cypress --save-dev
 ```
+```
 cd demoblaze_Cypress_Lidia
 ```
 
