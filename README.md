@@ -5,7 +5,9 @@ Cypress + TypeScript tests for the "buy a laptop" and login flows on https://www
 ## Setup
 
 Install Node.js (latest version), then install dependencies:
-
+```
+git clone https://github.com/lidiaPolyakov/demoblaze_Cypress_Lidia.git
+```
 ```
 npm install cypress --save-dev
 ```
