@@ -1,0 +1,8 @@
+[
+  { "id": 8, "title": "Sony vaio i5", "price": 790, "category": "notebook" },
+  { "id": 9, "title": "Sony vaio i7", "price": 790, "category": "notebook" },
+  { "id": 11, "title": "MacBook air", "price": 700, "category": "notebook" },
+  { "id": 12, "title": "Dell i7 8gb", "price": 700, "category": "notebook" },
+  { "id": 13, "title": "2017 Dell 15.6 Inch", "price": 700, "category": "notebook" },
+  { "id": 15, "title": "MacBook Pro", "price": 1100, "category": "notebook" }
+]
